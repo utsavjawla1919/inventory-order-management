@@ -70,8 +70,9 @@ export default function Customers() {
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="font-display text-2xl font-semibold text-ink">Customers</h1>
-          <p className="mt-1 text-sm text-ink/60">Manage the people you sell to.</p>
+          <p className="eyebrow">Contacts</p>
+          <h1 className="mt-1 font-display text-3xl font-semibold text-ink">Customers</h1>
+          <p className="mt-1.5 text-sm text-ink/55">Manage the people you sell to.</p>
         </div>
         <button type="button" className="btn-primary" onClick={() => setModalOpen(true)}>
           + Add Customer
@@ -79,7 +80,7 @@ export default function Customers() {
       </div>
 
       <div className="card">
-        <div className="flex items-center justify-between border-b border-border p-4">
+        <div className="flex items-center justify-between border-b border-border bg-paper/60 px-5 py-4">
           <SearchBar value={search} onChange={setSearch} placeholder="Search by name or email…" />
         </div>
 

@@ -49,7 +49,7 @@ export default function ProductFormModal({ open, initialData, onClose, onSubmit,
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/40 px-4">
       <div className="card w-full max-w-md p-6">
-        <h3 className="font-display text-lg font-semibold text-ink">
+        <h3 className="font-display text-xl font-semibold text-ink">
           {initialData ? "Edit Product" : "Add Product"}
         </h3>
         <form onSubmit={handleSubmit} className="mt-4 space-y-4">

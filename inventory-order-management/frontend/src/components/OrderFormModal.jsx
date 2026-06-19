@@ -64,7 +64,7 @@ export default function OrderFormModal({ open, customers, products, onClose, onS
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/40 px-4 py-8">
       <div className="card w-full max-w-2xl max-h-full overflow-y-auto p-6">
-        <h3 className="font-display text-lg font-semibold text-ink">Create Order</h3>
+        <h3 className="font-display text-xl font-semibold text-ink">Create Order</h3>
         <form onSubmit={handleSubmit} className="mt-4 space-y-5">
           <div>
             <label className="label" htmlFor="customer">Customer</label>

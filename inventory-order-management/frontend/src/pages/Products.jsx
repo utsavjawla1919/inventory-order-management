@@ -86,8 +86,9 @@ export default function Products() {
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="font-display text-2xl font-semibold text-ink">Products</h1>
-          <p className="mt-1 text-sm text-ink/60">Manage your catalog and stock levels.</p>
+          <p className="eyebrow">Catalog</p>
+          <h1 className="mt-1 font-display text-3xl font-semibold text-ink">Products</h1>
+          <p className="mt-1.5 text-sm text-ink/55">Manage your catalog and stock levels.</p>
         </div>
         <button type="button" className="btn-primary" onClick={openAddModal}>
           + Add Product
@@ -95,7 +96,7 @@ export default function Products() {
       </div>
 
       <div className="card">
-        <div className="flex items-center justify-between border-b border-border p-4">
+        <div className="flex items-center justify-between border-b border-border bg-paper/60 px-5 py-4">
           <SearchBar value={search} onChange={setSearch} placeholder="Search by name or SKU…" />
         </div>
 

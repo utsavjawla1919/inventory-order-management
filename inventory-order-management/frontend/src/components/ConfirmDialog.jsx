@@ -20,7 +20,7 @@ export default function ConfirmDialog({
       aria-labelledby="confirm-dialog-title"
     >
       <div className="card w-full max-w-sm p-6">
-        <h3 id="confirm-dialog-title" className="font-display text-lg font-semibold text-ink">
+        <h3 id="confirm-dialog-title" className="font-display text-xl font-semibold text-ink">
           {title}
         </h3>
         {message && <p className="mt-2 text-sm text-ink/70">{message}</p>}

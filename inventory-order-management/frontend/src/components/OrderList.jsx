@@ -13,22 +13,22 @@ export default function OrderList({ orders, onDelete }) {
     <div className="overflow-x-auto">
       <table className="w-full text-left text-sm">
         <thead>
-          <tr className="border-b border-border text-xs uppercase tracking-wide text-ink/50">
-            <th className="px-4 py-3 font-medium">Order</th>
-            <th className="px-4 py-3 font-medium">Customer</th>
-            <th className="px-4 py-3 font-medium">Items</th>
-            <th className="px-4 py-3 font-medium">Total</th>
-            <th className="px-4 py-3 font-medium">Date</th>
-            <th className="px-4 py-3 font-medium text-right">Actions</th>
+          <tr className="border-b border-border bg-paper/50 text-[11px] uppercase tracking-[0.08em] text-ink/45">
+            <th className="px-4 py-3 font-semibold">Order</th>
+            <th className="px-4 py-3 font-semibold">Customer</th>
+            <th className="px-4 py-3 font-semibold">Items</th>
+            <th className="px-4 py-3 font-semibold text-right">Total</th>
+            <th className="px-4 py-3 font-semibold">Date</th>
+            <th className="px-4 py-3 font-semibold text-right">Actions</th>
           </tr>
         </thead>
         <tbody>
           {orders.map((o) => (
-            <tr key={o.id} className="border-b border-border last:border-0 hover:bg-paper/60">
-              <td className="px-4 py-3 font-mono text-xs text-ink/70">#{o.id}</td>
+            <tr key={o.id} className="border-b border-border last:border-0 hover:bg-paper/50">
+              <td className="px-4 py-3 font-mono text-xs text-ink/60">#{o.id}</td>
               <td className="px-4 py-3 font-medium text-ink">{o.customer_name}</td>
-              <td className="px-4 py-3 text-ink/70">{o.items?.length ?? 0} item(s)</td>
-              <td className="px-4 py-3 font-mono text-ink/80">${Number(o.total_amount).toFixed(2)}</td>
+              <td className="px-4 py-3 text-ink/60">{o.items?.length ?? 0} item(s)</td>
+              <td className="px-4 py-3 text-right font-mono text-ink/80">${Number(o.total_amount).toFixed(2)}</td>
               <td className="px-4 py-3 text-ink/60">
                 {new Date(o.created_at).toLocaleDateString()}
               </td>

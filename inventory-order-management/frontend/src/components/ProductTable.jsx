@@ -16,20 +16,20 @@ export default function ProductTable({ products, onEdit, onDelete }) {
     <div className="overflow-x-auto">
       <table className="w-full text-left text-sm">
         <thead>
-          <tr className="border-b border-border text-xs uppercase tracking-wide text-ink/50">
-            <th className="px-4 py-3 font-medium">Product</th>
-            <th className="px-4 py-3 font-medium">SKU</th>
-            <th className="px-4 py-3 font-medium">Price</th>
-            <th className="px-4 py-3 font-medium">Stock</th>
-            <th className="px-4 py-3 font-medium text-right">Actions</th>
+          <tr className="border-b border-border bg-paper/50 text-[11px] uppercase tracking-[0.08em] text-ink/45">
+            <th className="px-4 py-3 font-semibold">Product</th>
+            <th className="px-4 py-3 font-semibold">SKU</th>
+            <th className="px-4 py-3 font-semibold text-right">Price</th>
+            <th className="px-4 py-3 font-semibold">Stock</th>
+            <th className="px-4 py-3 font-semibold text-right">Actions</th>
           </tr>
         </thead>
         <tbody>
           {products.map((p) => (
-            <tr key={p.id} className="border-b border-border last:border-0 hover:bg-paper/60">
+            <tr key={p.id} className="border-b border-border last:border-0 hover:bg-paper/50">
               <td className="px-4 py-3 font-medium text-ink">{p.name}</td>
-              <td className="px-4 py-3 font-mono text-xs text-ink/70">{p.sku}</td>
-              <td className="px-4 py-3 font-mono text-ink/80">${Number(p.price).toFixed(2)}</td>
+              <td className="px-4 py-3 font-mono text-xs text-ink/60">{p.sku}</td>
+              <td className="px-4 py-3 text-right font-mono text-ink/80">${Number(p.price).toFixed(2)}</td>
               <td className="px-4 py-3"><StockBadge stock={p.stock} /></td>
               <td className="px-4 py-3">
                 <div className="flex justify-end gap-2">

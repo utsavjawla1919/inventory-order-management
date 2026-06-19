@@ -32,47 +32,49 @@ export default function OrderDetails() {
         <Link to="/orders" className="text-sm font-medium text-primary hover:underline">
           ← Back to Orders
         </Link>
-        <h1 className="mt-2 font-display text-2xl font-semibold text-ink">
+        <h1 className="mt-2 font-display text-3xl font-semibold text-ink">
           Order #{order.id}
         </h1>
-        <p className="mt-1 text-sm text-ink/60">
+        <p className="mt-1.5 text-sm text-ink/55">
           Placed on {new Date(order.created_at).toLocaleString()}
         </p>
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <div className="card p-5">
-          <p className="text-xs uppercase tracking-wide text-ink/50">Customer</p>
-          <p className="mt-1 font-display text-lg font-semibold text-ink">{order.customer_name}</p>
+        <div className="card relative overflow-hidden p-5">
+          <span className="absolute inset-x-0 top-0 h-[3px] bg-primary/15" />
+          <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-ink/45">Customer</p>
+          <p className="mt-2 font-display text-xl font-semibold text-ink">{order.customer_name}</p>
         </div>
-        <div className="card p-5">
-          <p className="text-xs uppercase tracking-wide text-ink/50">Order Total</p>
-          <p className="mt-1 font-mono text-lg font-semibold text-ink">
+        <div className="card relative overflow-hidden p-5">
+          <span className="absolute inset-x-0 top-0 h-[3px] bg-accent" />
+          <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-ink/45">Order Total</p>
+          <p className="mt-2 font-mono text-xl font-semibold text-ink">
             ${Number(order.total_amount).toFixed(2)}
           </p>
         </div>
       </div>
 
-      <div className="card">
-        <div className="border-b border-border p-4">
-          <h2 className="font-display text-base font-semibold text-ink">Items</h2>
+      <div className="card overflow-hidden">
+        <div className="border-b border-border bg-paper/60 px-5 py-4">
+          <h2 className="font-display text-lg font-semibold text-ink">Items</h2>
         </div>
         <table className="w-full text-left text-sm">
           <thead>
-            <tr className="border-b border-border text-xs uppercase tracking-wide text-ink/50">
-              <th className="px-4 py-3 font-medium">Product</th>
-              <th className="px-4 py-3 font-medium">Unit Price</th>
-              <th className="px-4 py-3 font-medium">Quantity</th>
-              <th className="px-4 py-3 font-medium text-right">Subtotal</th>
+            <tr className="border-b border-border bg-paper/50 text-[11px] uppercase tracking-[0.08em] text-ink/45">
+              <th className="px-5 py-3 font-semibold">Product</th>
+              <th className="px-5 py-3 font-semibold text-right">Unit Price</th>
+              <th className="px-5 py-3 font-semibold text-right">Quantity</th>
+              <th className="px-5 py-3 font-semibold text-right">Subtotal</th>
             </tr>
           </thead>
           <tbody>
             {order.items.map((item) => (
-              <tr key={item.id} className="border-b border-border last:border-0">
-                <td className="px-4 py-3 font-medium text-ink">{item.product_name}</td>
-                <td className="px-4 py-3 font-mono text-ink/70">${Number(item.unit_price).toFixed(2)}</td>
-                <td className="px-4 py-3 text-ink/70">{item.quantity}</td>
-                <td className="px-4 py-3 text-right font-mono text-ink">
+              <tr key={item.id} className="border-b border-border last:border-0 hover:bg-paper/40">
+                <td className="px-5 py-3 font-medium text-ink">{item.product_name}</td>
+                <td className="px-5 py-3 text-right font-mono text-ink/70">${Number(item.unit_price).toFixed(2)}</td>
+                <td className="px-5 py-3 text-right text-ink/70">{item.quantity}</td>
+                <td className="px-5 py-3 text-right font-mono font-medium text-ink">
                   ${Number(item.subtotal).toFixed(2)}
                 </td>
               </tr>

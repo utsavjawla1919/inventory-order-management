@@ -83,8 +83,9 @@ export default function Orders() {
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="font-display text-2xl font-semibold text-ink">Orders</h1>
-          <p className="mt-1 text-sm text-ink/60">Track and manage customer orders.</p>
+          <p className="eyebrow">Fulfillment</p>
+          <h1 className="mt-1 font-display text-3xl font-semibold text-ink">Orders</h1>
+          <p className="mt-1.5 text-sm text-ink/55">Track and manage customer orders.</p>
         </div>
         <button type="button" className="btn-primary" onClick={openModal}>
           + Create Order
